@@ -1,0 +1,15 @@
+[submodule "react"]
+	path = react
+	url = https://github.com/Muzekit-HQ/muzekit-react-image-editor
+[submodule "javascript"]
+	path = javascript
+	url = https://github.com/Muzekit-HQ/muzekit-javascript-image-editor
+[submodule "angular"]
+	path = angular
+	url = https://github.com/Muzekit-HQ/muzekit-angular-image-editor
+[submodule "nextjs"]
+	path = nextjs
+	url = https://github.com/Muzekit-HQ/muzekit-nextjs-image-editor
+[submodule "react-video-editor"]
+	path = react-video-editor
+	url = https://github.com/Muzekit-HQ/muzekit-react-video-editor
