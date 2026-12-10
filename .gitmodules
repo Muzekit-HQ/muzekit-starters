@@ -13,3 +13,6 @@
 [submodule "react-video-editor"]
 	path = react-video-editor
 	url = https://github.com/Muzekit-HQ/muzekit-react-video-editor
+[submodule "reseller-marketing-toolkit"]
+	path = reseller-marketing-toolkit
+	url = https://github.com/Muzekit-HQ/muzekit-reseller-marketing-toolkit

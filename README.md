@@ -16,6 +16,14 @@ Starter apps for [Muzekit](https://muzekit.com), the white-label image and video
 
 Each folder is its own repo (a git submodule), with a README, an `AGENTS.md` for coding agents, a smoke test and deploy buttons for Vercel and Render.
 
+### Use cases
+
+| Starter | What it shows | Folder |
+|---|---|---|
+| [Reseller Marketing Toolkit](https://github.com/Muzekit-HQ/muzekit-reseller-marketing-toolkit) | Your team makes templates; resellers fill them in with your products and their own logo, then download. React, Vite and Express | [`reseller-marketing-toolkit/`](reseller-marketing-toolkit) |
+
+Its `AGENTS.md` has a step-by-step recipe for adding the same toolkit to an app you already have.
+
 ## Get one
 
 ```bash
