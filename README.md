@@ -22,7 +22,7 @@ Each folder is its own repo (a git submodule), with a README, an `AGENTS.md` for
 |---|---|---|
 | [Reseller Marketing Toolkit](https://github.com/Muzekit-HQ/muzekit-reseller-marketing-toolkit) | Your team makes templates; resellers fill them in with your products and their own logo, then download. React, Vite and Express | [`reseller-marketing-toolkit/`](reseller-marketing-toolkit) |
 
-Its `AGENTS.md` has a step-by-step recipe for adding the same toolkit to an app you already have.
+Each has a step-by-step recipe in its `AGENTS.md` for adding the same thing to an app you already have.
 
 ## Get one
 
@@ -41,7 +41,7 @@ git clone --recurse-submodules https://github.com/Muzekit-HQ/muzekit-starters
 1. Your server opens a session: `POST /v1/sessions` with your secret key and your signed-in user's id. Muzekit answers a short-lived `client_secret`.
 2. Your page loads the SDK and calls `Muzekit.mount()` with that secret. The editor opens for that user, with your templates, brand and look.
 
-The secret key never reaches the browser. Test keys (`mk_test_…`) are free on localhost; a deployed app needs a Live key and its domain under **Allowed domains**. See [sessions](https://muzekit.com/docs/sessions) and the [browser SDK](https://muzekit.com/docs/embed-sdk).
+The secret key never reaches the browser. Test keys (`mk_test_…`) are free on localhost; a deployed app needs a Live key and its domain under **Live domains** (dashboard, **Custom Domains**). See [sessions](https://muzekit.com/docs/sessions) and the [browser SDK](https://muzekit.com/docs/embed-sdk).
 
 ## Other stacks
 
